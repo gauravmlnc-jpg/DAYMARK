@@ -1,0 +1,17 @@
+{
+  "name": "DAYMARK Habit Tracker",
+  "short_name": "DAYMARK",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#101713",
+  "theme_color": "#101713",
+  "description": "Offline-first monthly habit tracker",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
